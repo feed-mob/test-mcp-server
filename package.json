@@ -8,7 +8,7 @@
     "start": "node --experimental-sqlite dist/http.js"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "^1.12.1",
+    "@modelcontextprotocol/sdk": "^1.32.0",
     "express": "^5.1.0",
     "zod": "^3.25.67"
   },
